@@ -12,6 +12,7 @@ __pycache__/
 data/*.jsonl
 data/*.pcap
 data/*.pcapng
+data/analytics.json
 
 # Editor and operating-system files
 .vscode/
