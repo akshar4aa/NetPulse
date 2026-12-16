@@ -13,9 +13,18 @@ data/*.jsonl
 data/*.pcap
 data/*.pcapng
 data/analytics.json
+data/abuseipdb_report.json
+data/abuseipdb_cache.json
 
 # Editor and operating-system files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+.env
+.env.*
+venv/
+__pycache__/
+
+# Ignore all generated data and reports
+data/*
